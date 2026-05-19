@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey there 👋 I'm Milani Rose
 
-<!--
-**Milanirosefrancis/Milanirosefrancis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Turning ideas into beautiful digital experiences ✨
 
-Here are some ideas to get you started:
+🎓 Tech enthusiast & creative builder  
+💡 Passionate about designing, developing, and exploring innovative ideas  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🌍 Connect With Me
+- GitHub: [Milanirosefrancis](https://github.com/Milanirosefrancis)
+- LinkedIn: [milanirosef](https://www.linkedin.com/in/milanirosef/)
+- Portfolio: [milanirose.dev](https://www.milanirose.dev)
+
+---
+
+## 💅 What I Love
+- Building creative projects
+- Designing beautiful user experiences
+- Exploring AI & modern technologies
+
+## 💬 Ask Me About
+Web development, design, AI tools, creativity & the latest tech trends
